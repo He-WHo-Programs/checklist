@@ -1,0 +1,15 @@
+{
+  "name": "C&F Remodeling Solutions LLC",
+  "short_name": "C&F Remodeling",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8ff",
+  "theme_color": "#001d68",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
